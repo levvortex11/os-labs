@@ -1,0 +1,121 @@
+623   execve("./parent", ["./parent"], 0x7ffe5d86f408 /* 21 vars */) = 0
+623   brk(NULL)                         = 0x5a4cf85ad000
+623   mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x73a5eaa54000
+623   access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+623   openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+623   fstat(3, {st_mode=S_IFREG|0644, st_size=19839, ...}) = 0
+623   mmap(NULL, 19839, PROT_READ, MAP_PRIVATE, 3, 0) = 0x73a5eaa4f000
+623   close(3)                          = 0
+623   openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+623   read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0@\0\0\0\0\0\0\0\20n \0\0\0\0\0\0\0\0\0@\08\0\16\0@\0@\0?\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+623   pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0"..., 784, 64) = 784
+623   fstat(3, {st_mode=S_IFREG|0755, st_size=2129424, ...}) = 0
+623   pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0"..., 784, 64) = 784
+623   mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x73a5ea800000
+623   mmap(0x73a5ea828000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x73a5ea828000
+623   mmap(0x73a5ea9b1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1b1000) = 0x73a5ea9b1000
+623   mmap(0x73a5eaa00000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ff000) = 0x73a5eaa00000
+623   mmap(0x73a5eaa06000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x73a5eaa06000
+623   close(3)                          = 0
+623   mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x73a5eaa4c000
+623   arch_prctl(ARCH_SET_FS, 0x73a5eaa4c740) = 0
+623   set_tid_address(0x73a5eaa4ca10)   = 623
+623   set_robust_list(0x73a5eaa4ca20, 24) = 0
+623   rseq(0x73a5eaa4d060, 0x20, 0, 0x53053053) = 0
+623   mprotect(0x73a5eaa00000, 16384, PROT_READ) = 0
+623   mprotect(0x5a4cc3af6000, 4096, PROT_READ) = 0
+623   mprotect(0x73a5eaa94000, 8192, PROT_READ) = 0
+623   prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+623   munmap(0x73a5eaa4f000, 19839)     = 0
+623   read(0, "r", 1)                   = 1
+623   read(0, "e", 1)                   = 1
+623   read(0, "s", 1)                   = 1
+623   read(0, "u", 1)                   = 1
+623   read(0, "l", 1)                   = 1
+623   read(0, "t", 1)                   = 1
+623   read(0, ".", 1)                   = 1
+623   read(0, "t", 1)                   = 1
+623   read(0, "x", 1)                   = 1
+623   read(0, "t", 1)                   = 1
+623   read(0, "\n", 1)                  = 1
+623   rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x73a5ea845330}, NULL, 8) = 0
+623   pipe2([3, 4], 0)                  = 0
+623   pipe2([5, 6], 0)                  = 0
+623   clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x73a5eaa4ca10) = 624
+624   set_robust_list(0x73a5eaa4ca20, 24 <unfinished ...>
+623   close(3 <unfinished ...>
+624   <... set_robust_list resumed>)    = 0
+623   <... close resumed>)              = 0
+623   close(6 <unfinished ...>
+624   close(4 <unfinished ...>
+623   <... close resumed>)              = 0
+624   <... close resumed>)              = 0
+623   poll([{fd=0, events=POLLIN}, {fd=5, events=POLLIN}], 2, -1 <unfinished ...>
+624   close(5 <unfinished ...>
+623   <... poll resumed>)               = 1 ([{fd=0, revents=POLLIN|POLLHUP}])
+624   <... close resumed>)              = 0
+623   read(0,  <unfinished ...>
+624   dup2(3, 0 <unfinished ...>
+623   <... read resumed>"100 2 5\n-20 3\n7\n", 4096) = 16
+624   <... dup2 resumed>)               = 0
+623   write(4, "100 2 5\n-20 3\n7\n", 16 <unfinished ...>
+624   dup2(6, 1 <unfinished ...>
+623   <... write resumed>)              = 16
+624   <... dup2 resumed>)               = 1
+623   poll([{fd=0, events=POLLIN}, {fd=5, events=POLLIN}], 2, -1 <unfinished ...>
+624   close(3 <unfinished ...>
+623   <... poll resumed>)               = 1 ([{fd=0, revents=POLLHUP}])
+624   <... close resumed>)              = 0
+623   read(0,  <unfinished ...>
+624   close(6 <unfinished ...>
+623   <... read resumed>"", 4096)       = 0
+624   <... close resumed>)              = 0
+623   close(4 <unfinished ...>
+624   execve("./child", ["./child", "result.txt"], 0x7ffd6352c418 /* 21 vars */ <unfinished ...>
+623   <... close resumed>)              = 0
+623   poll([{fd=-1}, {fd=5, events=POLLIN}], 2, -1 <unfinished ...>
+624   <... execve resumed>)             = 0
+624   brk(NULL)                         = 0x560d38bbd000
+624   mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x77949360b000
+624   access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+624   openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+624   fstat(3, {st_mode=S_IFREG|0644, st_size=19839, ...}) = 0
+624   mmap(NULL, 19839, PROT_READ, MAP_PRIVATE, 3, 0) = 0x779493606000
+624   close(3)                          = 0
+624   openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+624   read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0@\0\0\0\0\0\0\0\20n \0\0\0\0\0\0\0\0\0@\08\0\16\0@\0@\0?\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+624   pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0"..., 784, 64) = 784
+624   fstat(3, {st_mode=S_IFREG|0755, st_size=2129424, ...}) = 0
+624   pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0"..., 784, 64) = 784
+624   mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x779493200000
+624   mmap(0x779493228000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x779493228000
+624   mmap(0x7794933b1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1b1000) = 0x7794933b1000
+624   mmap(0x779493400000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ff000) = 0x779493400000
+624   mmap(0x779493406000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x779493406000
+624   close(3)                          = 0
+624   mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x779493603000
+624   arch_prctl(ARCH_SET_FS, 0x779493603740) = 0
+624   set_tid_address(0x779493603a10)   = 624
+624   set_robust_list(0x779493603a20, 24) = 0
+624   rseq(0x779493604060, 0x20, 0, 0x53053053) = 0
+624   mprotect(0x779493400000, 16384, PROT_READ) = 0
+624   mprotect(0x560d11856000, 4096, PROT_READ) = 0
+624   mprotect(0x77949364b000, 8192, PROT_READ) = 0
+624   prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+624   munmap(0x779493606000, 19839)     = 0
+624   openat(AT_FDCWD, "result.txt", O_WRONLY|O_CREAT|O_TRUNC, 0600) = 3
+624   read(0, "100 2 5\n-20 3\n7\n", 4096) = 16
+624   write(3, "10\n", 3)               = 3
+624   write(3, "-6\n", 3)               = 3
+624   write(3, "7\n", 2)                = 2
+624   read(0, "", 4096)                 = 0
+624   close(3)                          = 0
+624   exit_group(0)                     = ?
+623   <... poll resumed>)               = 1 ([{fd=5, revents=POLLHUP}])
+624   +++ exited with 0 +++
+623   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=624, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+623   read(5, "", 1)                    = 0
+623   close(5)                          = 0
+623   wait4(624, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 624
+623   exit_group(0)                     = ?
+623   +++ exited with 0 +++
