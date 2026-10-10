@@ -83,6 +83,16 @@ for item in list(body):
     if not item.tag.endswith('sectPr'): body.remove(item)
 style = next(s for s in doc.styles if s.style_id == 'Normal')
 style.font.name = 'Times New Roman'; style.font.size = Pt(12)
+title = [p.text for p in Document(root.parent / 'os-lab1/materials/report-template.docx').paragraphs[:4]]
+title += ['', '', 'Лабораторная работа №2', 'по курсу «Операционные системы»', 'Вариант 3',
+          '', '', 'Вихарев Лев Александрович', 'М8О-214БВ-25', 'Преподаватель: Бахарев В.Д.', '', '', 'Москва, 2026']
+for i, line in enumerate(title):
+    p = doc.add_paragraph()
+    p.alignment = 2 if 11 <= i <= 13 else 1
+    r = p.add_run(line)
+    r.bold = i < 9
+    r.font.size = Pt(13 if i == 3 else 14)
+doc.add_page_break()
 for typ, value in blocks:
     if typ == 'h': doc.add_heading(value, level=1)
     elif typ == 'p': doc.add_paragraph(value)
@@ -100,7 +110,10 @@ styles = getSampleStyleSheet()
 normal = ParagraphStyle('ru', parent=styles['Normal'], fontName='Body', fontSize=10, leading=14)
 head = ParagraphStyle('ruh', parent=normal, fontSize=13, leading=17, spaceBefore=12, spaceAfter=6, keepWithNext=True)
 cell_style = ParagraphStyle('cell', parent=normal, fontSize=8, leading=11)
-story = []
+from reportlab.platypus import PageBreak
+cover = ParagraphStyle('cover', parent=normal, alignment=1, fontSize=12, leading=18)
+story = [Paragraph(escape(line), cover) if line else Spacer(1, 38) for line in title]
+story.append(PageBreak())
 for typ, value in blocks:
     if typ == 'h': story.append(Paragraph(escape(value), head))
     elif typ == 'p': story.extend([Paragraph(escape(value), normal), Spacer(1, 6)])
