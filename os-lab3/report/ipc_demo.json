@@ -1,0 +1,19 @@
+{
+  "parent_pid": 381,
+  "child_pid": 382,
+  "objects": [
+    "oslab3_381_21_438195958_0_m",
+    "sem.oslab3_381_21_438195958_0_d",
+    "sem.oslab3_381_21_438195958_0_r"
+  ],
+  "mappings": {
+    "381": [
+      "746e571d5000-746e571d7000 rw-s 00000000 00:41 2                          /dev/shm/oslab3_381_21_438195958_0_m"
+    ],
+    "382": [
+      "7733eb4fb000-7733eb4fd000 rw-s 00000000 00:41 2                          /dev/shm/oslab3_381_21_438195958_0_m"
+    ]
+  },
+  "filesystem": "tmpfs",
+  "removed_after_exit": true
+}

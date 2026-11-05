@@ -1,0 +1,172 @@
+{
+  "environment": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "sanitized": true,
+  "tests": [
+    {
+      "name": "sequential integer division",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "limits and signs",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "whitespace and CRLF",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "EOF without newline",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "empty command stream",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "filename with spaces",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zero stops all following commands",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "Division by zero."
+    },
+    {
+      "name": "negative zero divisor",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "Division by zero."
+    },
+    {
+      "name": "division overflow",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "Integer division overflow."
+    },
+    {
+      "name": "positive input overflow",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "Integer is out of range."
+    },
+    {
+      "name": "negative input overflow",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "Integer is out of range."
+    },
+    {
+      "name": "invalid character",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "Invalid integer."
+    },
+    {
+      "name": "bare sign",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "A sign must be followed by digits."
+    },
+    {
+      "name": "empty line",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "Empty command."
+    },
+    {
+      "name": "embedded NUL",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "Invalid integer."
+    },
+    {
+      "name": "missing output directory",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "open output file: errno=2"
+    },
+    {
+      "name": "exec failure",
+      "passed": true,
+      "exit_code": 1,
+      "stderr": "execv: errno=2\nChild exited before acknowledgement."
+    },
+    {
+      "name": "line much larger than shared block",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "1000 random commands",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zero with stdin still open",
+      "passed": true,
+      "exit_code": 1
+    },
+    {
+      "name": "12 concurrent pairs: unique names, shared mappings, permissions, cleanup",
+      "passed": true
+    },
+    {
+      "name": "child: no hang and no leaked IPC names",
+      "passed": true
+    },
+    {
+      "name": "parent SIGTERM: no hang and no leaked IPC names",
+      "passed": true
+    },
+    {
+      "name": "parent SIGKILL: no hang and no leaked IPC names",
+      "passed": true
+    },
+    {
+      "name": "integer split across shared-memory blocks",
+      "passed": true,
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "name": "blank lines before filename",
+      "passed": true
+    },
+    {
+      "name": "child rejects absent shared-memory object",
+      "passed": true
+    },
+    {
+      "name": "overlong filename rejected before IPC creation",
+      "passed": true
+    },
+    {
+      "name": "NUL in filename rejected",
+      "passed": true
+    },
+    {
+      "name": "output write error stops both processes",
+      "passed": true
+    },
+    {
+      "name": "binary audit: named shared memory and semaphores, no pipe IPC",
+      "passed": true
+    }
+  ]
+}
