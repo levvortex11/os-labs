@@ -1,0 +1,63 @@
+682   execve("./linked", ["./linked"], 0x7ffc12a646b8 /* 21 vars */) = 0
+682   brk(NULL)                         = 0x59e9c8a6a000
+682   mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e556eaa1000
+682   readlinkat(AT_FDCWD, "/proc/self/exe", "/tmp/tmptm3q1vw6/linked", 4096) = 23
+682   access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+682   openat(AT_FDCWD, "/tmp/tmptm3q1vw6/glibc-hwcaps/x86-64-v3/libfirst.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+682   newfstatat(AT_FDCWD, "/tmp/tmptm3q1vw6/glibc-hwcaps/x86-64-v3/", 0x7fffedd63ee0, 0) = -1 ENOENT (No such file or directory)
+682   openat(AT_FDCWD, "/tmp/tmptm3q1vw6/glibc-hwcaps/x86-64-v2/libfirst.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+682   newfstatat(AT_FDCWD, "/tmp/tmptm3q1vw6/glibc-hwcaps/x86-64-v2/", 0x7fffedd63ee0, 0) = -1 ENOENT (No such file or directory)
+682   openat(AT_FDCWD, "/tmp/tmptm3q1vw6/libfirst.so", O_RDONLY|O_CLOEXEC) = 3
+682   read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\2605\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\36\0\35\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\200\5\0\0\0\0\0\0\200\5\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0"..., 832) = 832
+682   fstat(3, {st_mode=S_IFREG|0755, st_size=15664, ...}) = 0
+682   mmap(NULL, 16416, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7e556ea9c000
+682   mmap(0x7e556ea9d000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1000) = 0x7e556ea9d000
+682   mmap(0x7e556ea9e000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x7e556ea9e000
+682   mmap(0x7e556ea9f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x7e556ea9f000
+682   close(3)                          = 0
+682   openat(AT_FDCWD, "/tmp/tmptm3q1vw6/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+682   openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+682   fstat(3, {st_mode=S_IFREG|0644, st_size=19839, ...}) = 0
+682   mmap(NULL, 19839, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7e556ea97000
+682   close(3)                          = 0
+682   openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+682   read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0@\0\0\0\0\0\0\0\20n \0\0\0\0\0\0\0\0\0@\08\0\16\0@\0@\0?\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+682   pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0"..., 784, 64) = 784
+682   fstat(3, {st_mode=S_IFREG|0755, st_size=2129424, ...}) = 0
+682   pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0"..., 784, 64) = 784
+682   mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7e556e800000
+682   mmap(0x7e556e828000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x7e556e828000
+682   mmap(0x7e556e9b1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1b1000) = 0x7e556e9b1000
+682   mmap(0x7e556ea00000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ff000) = 0x7e556ea00000
+682   mmap(0x7e556ea06000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7e556ea06000
+682   close(3)                          = 0
+682   openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+682   read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0h\201\16\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\37\0\36\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\350\366\0\0\0\0\0\0\350\366\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0"..., 832) = 832
+682   fstat(3, {st_mode=S_IFREG|0644, st_size=952616, ...}) = 0
+682   mmap(NULL, 950296, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7e556e717000
+682   mmap(0x7e556e727000, 520192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x10000) = 0x7e556e727000
+682   mmap(0x7e556e7a6000, 360448, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8f000) = 0x7e556e7a6000
+682   mmap(0x7e556e7fe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xe7000) = 0x7e556e7fe000
+682   close(3)                          = 0
+682   mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e556ea94000
+682   arch_prctl(ARCH_SET_FS, 0x7e556ea94740) = 0
+682   set_tid_address(0x7e556ea94a10)   = 682
+682   set_robust_list(0x7e556ea94a20, 24) = 0
+682   rseq(0x7e556ea95060, 0x20, 0, 0x53053053) = 0
+682   mprotect(0x7e556ea00000, 16384, PROT_READ) = 0
+682   mprotect(0x7e556e7fe000, 4096, PROT_READ) = 0
+682   mprotect(0x7e556ea9f000, 4096, PROT_READ) = 0
+682   mprotect(0x59e994b5f000, 4096, PROT_READ) = 0
+682   mprotect(0x7e556eae1000, 8192, PROT_READ) = 0
+682   prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+682   munmap(0x7e556ea97000, 19839)     = 0
+682   fstat(1, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+682   getrandom("\x76\x9e\xb1\x91\xb3\xa9\x15\xc4", 8, GRND_NONBLOCK) = 8
+682   brk(NULL)                         = 0x59e9c8a6a000
+682   brk(0x59e9c8a8b000)               = 0x59e9c8a8b000
+682   fstat(0, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+682   read(0, "1 0 1 1\n2 48 18\n", 4096) = 16
+682   read(0, "", 4096)                 = 0
+682   write(1, "1 a b step: integral | 2 a b: gcd | Ctrl+D: exit\n0.47942555\n6\n", 62) = 62
+682   exit_group(0)                     = ?
+682   +++ exited with 0 +++
