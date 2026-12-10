@@ -1,0 +1,4 @@
+*.o
+dag
+__pycache__/
+*.out

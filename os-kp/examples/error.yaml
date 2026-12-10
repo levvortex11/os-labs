@@ -1,0 +1,15 @@
+semaphore pool:
+  capacity: 2
+job start:
+  cmd: "true"
+job bad:
+  cmd: "sleep 0.1; exit 7"
+  after: start
+  resource: pool
+job slow:
+  cmd: "sleep 10; echo unexpected"
+  after: start
+  resource: pool
+job end:
+  cmd: echo unexpected
+  after: bad,slow

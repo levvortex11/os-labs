@@ -1,0 +1,6 @@
+job a:
+  cmd: echo a
+  after: b
+job b:
+  cmd: echo b
+  after: a

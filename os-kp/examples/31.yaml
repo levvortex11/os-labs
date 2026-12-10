@@ -1,0 +1,18 @@
+mutex pool: {}
+job start:
+  cmd: true
+job a:
+  cmd: sleep 0.04
+  after: start
+  resource: pool
+job b:
+  cmd: sleep 0.12
+  after: start
+  resource: pool
+job c:
+  cmd: sleep 0.04
+  after: start
+  resource: pool
+job end:
+  cmd: echo finished
+  after: a,b,c
